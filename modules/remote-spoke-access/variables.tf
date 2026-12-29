@@ -1,5 +1,5 @@
 variable "name" {
-  description = "Prefix for names, e.g. s27-tokyo"
+  description = "Prefix for names, e.g. s25-tokyo"
   type        = string
 }
 

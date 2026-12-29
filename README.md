@@ -1,4 +1,4 @@
-# pov-s27 — Multi-Region SSM Hub & Spoke with Terraform Modules
+# pov-s25 — Multi-Region SSM Hub & Spoke with Terraform Modules
 
 Same design as **pov-s25**, rebuilt with **reusable modules** and **one root / one state / one apply**.
 
@@ -23,9 +23,9 @@ modules/
     main.tf                   peering + accepter, routes, SG rules, s3 zone association
 ```
 
-## s25 → s27: what changed
+##  what changed
 
-| s25 | s27 |
+| without modules | with modules |
 |---|---|
 | 3 copied folders (`singapore/`, `tokyo/`, `ireland/`) | `modules/region` called 3 times |
 | `spoke1_*` / `spoke2_*` copied resources | `for_each = var.spokes` (add a spoke = add one map entry) |

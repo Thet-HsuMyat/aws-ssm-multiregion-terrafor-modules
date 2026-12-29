@@ -1,4 +1,4 @@
-# IAM is global: var.name (s27-singapore, s27-tokyo, ...) keeps names unique.
+# IAM is global: var.name (s25-singapore, s25-tokyo, ...) keeps names unique.
 resource "aws_iam_role" "ssm" {
   name = "${var.name}-session-manager-role"
   assume_role_policy = jsonencode({
